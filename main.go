@@ -19,5 +19,10 @@ func main() {
 	var price [5]string
 	fmt.Println("the price is ", price)
 	fmt.Printf("the print arrya is %q", price)
+	var names [6]string
+	names[0] = "abhishek"
+	names[2] = "akkay"
+	fmt.Println("the names is ", names[2])
+	fmt.Println("the lenght of names", len(names))
 
 }
